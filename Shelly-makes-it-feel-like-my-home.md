@@ -22,4 +22,4 @@ House specs:
 OS: HomeAssistant;
 Voices Assistantes: Google and HomeAssistant (testing)
 
-![smarthome floor 1](https://ibb.co/PGJFw4K4)
+![smarthome floor 1](https://github.com/Tjda/smarthome/blob/main/imgs/Floor%201.png)
