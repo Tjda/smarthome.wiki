@@ -11,8 +11,15 @@ On days when very high temperatures are forecast, the south-facing blinds close 
 
 The garden irrigation is also automated **(via Shelly 1)** and only runs if it hasn’t rained in the last three days and there’s no rain forecast for the day. The watering duration is based on the predicted temperature, adjusting to the actual needs of the plants while avoiding waste.
 
+## Human-Centered Comfort
 Lighting in hallways, bathrooms, garage, kitchen, and living areas turns on and off automatically based on motion **(Shelly BL Motion)** and presence sensors. In bedrooms and adjacent areas, the lighting adapts when someone is sleeping — creating a calm environment, respecting rest, and keeping automations active.
 
 When leaving the house with the car, all I need to say is “Hey Google, open garage”, and both gates **(2x Shelly 1)** open automatically. If we leave through the main door and lock it, the system notifies us if any door, window, or gate was left open.
 
 All of this silent intelligence is made possible by the reliability and versatility of Shelly devices. They measure, act, switch, and respond to context — allowing us to live with more comfort, safety, and efficiency, without giving up simplicity.
+
+House specs:
+OS: HomeAssistant;
+Voices Assistantes: Google and HomeAssistant (testing)
+
+![smarthome floor 1](https://ibb.co/PGJFw4K4)
